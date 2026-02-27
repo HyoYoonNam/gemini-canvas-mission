@@ -17,36 +17,36 @@ Gemini Canvas 미션 결과물을 관리하는 저장소입니다.
 
 ---
 
-## 앱 이름: 시스테밀(Systemeal)
+## demo videos
 
-## 카테고리: 유틸리티 앱
+<table width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <strong>🍱 Systemeal</strong><br>
+      <video src="https://github.com/user-attachments/assets/8826fc79-92d1-4baa-892c-501f757b1c42" width="100%" muted autoplay loop playsinline></video>
+    </td>
+    <td align="center" width="50%">
+      <strong>🔍 FindMe</strong><br>
+      <video src="https://github.com/user-attachments/assets/1bd3fa77-3c7b-4b13-b793-ce7ed3c72220" width="100%" muted autoplay loop playsinline></video>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>☕️ you, jvm. ok?</strong><br>
+      <video src="https://github.com/user-attachments/assets/1ad221f9-fe12-42f9-b24c-79c0f2feb274" width="100%" muted autoplay loop playsinline></video>
+    </td>
+    <td align="center" width="50%">
+      <strong>🍚 bobfriend</strong><br>
+      <video src="https://github.com/user-attachments/assets/6913ee80-805d-4354-a7f5-7a9e65b23ce1" width="100%" muted autoplay loop playsinline></video>
+    </td>
+  </tr>
+</table>
+
+## 시스테밀(Systemeal)
 
 ### 배포 링크
 
 https://gemini.google.com/share/5a4e9d266fcc
-
-### 이 앱을 만든 이유
-
-- **어떤 문제/불편함을 해결하려고 했나요?**
-  ```text
-  기존에는 아래 첨부한 사진과 같이 노션의 표 기능을 이용하여 직접 횟수를 업데이트했다.
-  이 과정에서 횟수를 쓰고 지우는 불편함과 더불어 "내가 횟수를 증가시켰나?"하는 헷갈림으로 인한 오류 위험까지 있었다.
-  또한 한 요리에 포함되어 횟수를 공통으로 증가시키면 되는 여러 식재료가 있음에도 불구하고 개별적으로 관리해야 되는 비효율도 있었다.
-  
-  위에서 언급한 세 가지 문제/불편함을 해결하기 위해 버튼을 통한 증가 기능, 여러 식재료를 '요리'라는 상위 항목에 포함시키는 기능 등을 구현했다.
-  ```
-  ![legacy-notion-table](assets/legacy-notion-table.png)
-
-- **이 앱을 언제, 어떻게 사용할 건가요?**
-  ```text
-  자취 시작 이후 아침과 저녁 메뉴를 매번 동일하게 구성하여 요리하고 있다.
-  각 요리 과정에서 클릭 한번으로 내가 사용하는 식재료의 사용 횟수를 관리함으로써 영양소와 비용을 시스템화할 것이다.
-  ```
-  
-### 주요 기능
-
-- 항목(식재료, 요리) 등록/삭제
-- 요리의 하위에 식재료 등록
 
 ### 미리보기
 
@@ -54,28 +54,37 @@ https://gemini.google.com/share/5a4e9d266fcc
 
 ---
 
+## 앱 이름: 나를 찾아줘(find me)
+
+오고가며 익숙해진 우테코 크루, 인사를 건네고 싶은데 닉네임을 몰라서 뭐라 부를지 모르겠다!
+
+오늘 퇴근할 땐 꼭 `나를 찾아줘` 게임하면서 외워야지!
+
+### 배포 링크
+
+https://gemini.google.com/share/af61d1ec5166
+
+### 미리보기
+
+![findme-preview](assets/findme-preview.png)
+
+### 사용 예시
+
+<video src="assets/findme-demo.mp4" controls width="100%" muted playsinline></video>
+
+---
+
 ## 앱 이름: 이쟈부터 네 이름은 JVM이여(you, jvm. ok?)
 
-## 카테고리: 학습
+> 오늘은 우테코 첫 출석날이다. 그런데 아침에 눈을 뜨고 보니 갑자기 공사 현장에 있게된 것이 아닌가!
+> 
+> 저 험악하게 생긴 아저씨가 자꾸 내 쪽을 보며 "어이 j씨~"라며 누군가를 부른다.
+> 
+> 잠깐, 설마 나를 부르는 거야?! 저는 j씨가 아니라 루드비코라고요!! 공부하러 왔지. 공사일 하러 온 게 아니란 말이에요~~. TㅅT
 
 ### 배포 링크
 
 https://gemini.google.com/share/e93752d09e5c
-
-### 이 앱을 만든 이유
-
-- **어떤 문제/불편함을 해결하려고 했나요?**
-  ```text
-  JVM 메모리 구조를 학습해서 익히더라도 우테코 미션을 수행하는 등의 평소 생활에서 그 구조를 매번 상상하며 코드를 작성하지는 않는다.
-  그래서 학습후 얼마간은 구조를 다 이해했다는 생각이 들지만, 시간이 더 지나고 나면 어느덧 헷갈리기 시작한다.
-  
-  반복과 시각적 자극이라는 좋은 학습법을 결합해서 헷갈리는 주기를 점점 늘려보자!
-  ```
-
-- **이 앱을 언제, 어떻게 사용할 건가요?**
-  ```text
-  일상을 지내다보니 어느덧 JVM 메모리 구조가 헷갈릴 때 가벼운 마음으로 사용하겠다.
-  ``` 
 
 ### 미리보기
 
@@ -83,69 +92,11 @@ https://gemini.google.com/share/e93752d09e5c
 
 ---
 
-## 앱 이름: 나를 찾아줘(find me)
-
-## 카테고리: 게임
-
-### 배포 링크
-
-https://gemini.google.com/share/af61d1ec5166
-
-### 이 앱을 만든 이유
-
-- **어떤 문제/불편함을 해결하려고 했나요?**
-  ```text
-  10개월간 동고동락할 크루원들이지만, 물리적/시간적 한계로 인해 짧은 시간만에 모두와 친해지기는 어렵다.
-  누구나 한번쯤 즐겨봤을 '같은 그림 찾기' 게임으로부터 영감을 받아 크루원의 닉네임과 슬랙 프로필 사진을 올바르게 짝지으며 내적 친밀감을 쌓도록 의도했다.
-  ```
-
-- **이 앱을 언제, 어떻게 사용할 건가요?**
-  ```text
-  자취 시작 이후 아침과 저녁 메뉴를 매번 동일하게 구성하여 요리하고 있다.
-  각 요리 과정에서 클릭 한번으로 내가 사용하는 식재료의 사용 횟수를 관리함으로써 영양소와 비용을 시스템화할 것이다.
-  ```
-  
-### 주요 기능
-
-- 카드 짝을 올바르게 맞추면 점수를 부여하고, 계속 맞출 기회를 얻는다.
-  - 연속해서 맞추는 경우에는 콤보 점수를 추가로 부여한다.
-- 카드 짝을 틀리면 점수를 감점한다.
-- 랭킹 시스템을 통해 다른 사용자들과 경쟁한다.
-
-### 미리보기
-
-![findme-preview](assets/findme-preview.png)
-
----
-
 ## 앱 이름: 우테코 밥친구
-
-## 카테고리: 페어 프롬프트 릴레이
 
 ### 배포 링크
 
 https://gemini.google.com/share/43eba2cdca1d
-
-### 이 앱을 만든 이유
-
-- **어떤 문제/불편함을 해결하려고 했나요?**
-  ```text
-  인간은 위기에 직면했을 때 이를 극복하며 성장한다.
-  갑자기 타인과 밥을 먹어야 되는 위기(?)를 극복하며 소프트 스킬에 능숙해지자.
-  ```
-
-- **이 앱을 언제, 어떻게 사용할 건가요?**
-  ```text
-  팀/페어 미션으로 인해 결속을 다져야 하거나 식사시간 때 회의를 해야될 경우를 제외하고는 새로운 크루들과 밥친구를 통해 결속을 다질 예정이다.
-  ```
-
-### 주요 기능
-
-- 사용자가 설정한 속성에 따라 밥친구를 매칭한다.
-  - 설정 속성
-    - 오늘 밥친구를 통해 매칭되기를 원하는지 여부
-    - 선호하는 식당
-- 속성이 맞는 사용자의 수가 적어 매칭이 어려울 경우에는 다른 속성의 사용자와 함께 매칭한다.
 
 ### 미리 보기
 
