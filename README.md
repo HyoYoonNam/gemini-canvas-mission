@@ -127,6 +127,45 @@ AI 활용으로 1인 생산성이 증가한다고 이전에 하던 인간 동료
 
 ---
 
+## 사용자 피드백 기반 개선
+
+02월 28일(금) 데모 데이, 연극조 내에서 자랑하고 싶은 앱 1개를 시연하고 그에 대한 한 줄 피드백을 받는다. 그리고 이를 기반으로 개선한다.
+
+### 기준 피드백
+
+https://github.com/woowacourse/gemini-canvas-mission/pull/114#discussion_r2862027735
+
+#### 프롬프트
+
+```text
+반갑다! 크루들에게 피드백을 요청한 결과를 기반으로 너에게 개선을 요청할게.
+
+틀린 답을 입력했을 때 단순히 틀렸다고만 하지 말고, 약간 츤데레 스타일로 자바 공식문서나 baeldung, geeksforgeeks 등 신뢰도 높은 관련 레퍼런스를 찾아서 링크로 제공해주면 좋겠어.
+```
+
+#### Before & After
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="center">Before</th>
+      <th align="center">After</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" align="center">
+        <img src="assets/youjvmok-improve-before.png" width="100%" alt="Before">
+      </td>
+      <td width="50%" align="center">
+        <img src="assets/youjvmok-improve-after.png" width="100%" alt="After">
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
 ## AI 사용 일지
 
 대상 앱: 시스테밀(Systemeal)
